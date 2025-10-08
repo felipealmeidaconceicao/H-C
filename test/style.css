@@ -1,0 +1,11 @@
+h1{
+        color: chocolate;
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: greenyellow;
+     }
+ body{
+        background-color: rgb(0, 213, 255);
+     }
+mark{
+    background-color: brown;
+    }
